@@ -22,5 +22,14 @@
 ***
 
 ***
+- _6.03.19_
+- _22:06_
+- _Created application properties file, reconfigured database, made the scheme of db_
+- _Some problem with favorite table_
+- _Trying to resolve that problem_
+
+***
+
+***
 _write here_
 ***
