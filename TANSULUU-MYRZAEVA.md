@@ -12,7 +12,6 @@
 - Going t write test case for UserController functions_
 ***
 
-***
 - _6.03.19_
 - _22:06_
 - _Created application properties file, reconfigured database, made the scheme of db_
@@ -21,15 +20,14 @@
 
 ***
 
-***
-- _6.03.19_
+- _07.03.19_
 - _22:06_
-- _Created application properties file, reconfigured database, made the scheme of db_
-- _Some problem with favorite table_
-- _Trying to resolve that problem_
+- _Merged all pull requests_
+- _Without any problem_
+- _Going to continue writing testing_
 
 ***
-
+![Data base scheme](https://github.com/tansuluu/Opentravel/blob/master/src/main/resources/database/60761ad7-7e67-44c9-8ebf-23555acd4efb.jpg)
 ***
 _write here_
 ***
