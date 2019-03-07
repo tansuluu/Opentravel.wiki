@@ -19,6 +19,9 @@
 - _Trying to resolve that problem_
 
 ***
+## Database scheme
+![Data base scheme](https://github.com/tansuluu/Opentravel/blob/master/src/main/resources/database/60761ad7-7e67-44c9-8ebf-23555acd4efb.jpg)
+***
 
 - _07.03.19_
 - _22:06_
@@ -27,7 +30,7 @@
 - _Going to continue writing testing_
 
 ***
-![Data base scheme](https://github.com/tansuluu/Opentravel/blob/master/src/main/resources/database/60761ad7-7e67-44c9-8ebf-23555acd4efb.jpg)
+
 ***
 _write here_
 ***
