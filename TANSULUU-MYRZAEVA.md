@@ -5,13 +5,20 @@
 - **Remarks/comments**?
 
 ***
-*** Example ***
 - _05.03.19_
-- _18:46_
-- _Worked with some front-end part and successfully merged code with main tree._
+- _15:46_
+- _Wrote unit test for UserService functions(findById(long id), findByUsername), all tests passed!_
 - _No issues observed._
-- _Waiting for tester commnts on my work done._
-*** End of example ***
+- Going t write test case for UserController functions_
+***
+
+***
+- _6.03.19_
+- _22:06_
+- _Created application properties file, reconfigured database, made the scheme of db_
+- _Some problem with favorite table_
+- _Trying to resolve that problem_
+
 ***
 
 ***
