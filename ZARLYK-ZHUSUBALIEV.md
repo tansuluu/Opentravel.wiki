@@ -15,11 +15,11 @@
 ***
 
 ***
-_write here_
-***
-
 - _06.03.19_
 - _23:08_
 - _Done selenium for project in local PC. Acceptance tests for LUP6, LUP8, LUP9 finished hand writed tests(not automated, without selenium). _
 - _No issues observed._
 - _Waiting for full server work._
+
+***
+
