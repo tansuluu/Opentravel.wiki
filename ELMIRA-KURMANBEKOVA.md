@@ -4,16 +4,12 @@
 - **Any issues**?
 - **Remarks/comments**?
 
-***
-*** Example ***
-- _05.03.19_
-- _18:46_
-- _Worked with some front-end part and successfully merged code with main tree._
-- _No issues observed._
-- _Waiting for tester commnts on my work done._
-*** End of example ***
-***
+
+- 05.03.19
+- 18:46
+- Worked with some front-end part and successfully merged code with main tree._
+- No issues observed.
+- Waiting for tester commnts on my work done.
 
 ***
-_write here_
-***
+
