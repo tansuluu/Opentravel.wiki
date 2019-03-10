@@ -30,7 +30,13 @@
 - _Going to continue writing testing_
 
 ***
+- _08.03.19_
+- _20:50_
+- _Merged all pull requests, ran a project, filled database_
+- _Some issues in front, opened issue_
+- _Write unit test for Storage service_
 
+***
 ***
 _write here_
 ***
