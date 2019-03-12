@@ -24,7 +24,7 @@ By clicking the page he will get more information.
 * as well more information about site.
 
 > On `offers` page:
- for more convenience, there is search offers by title, and read detailed information about that place, view how many people have seen and liked it, also read comments that have been left,
+* for more convenience, there is search offers by title, and read detailed information about that place, view how many people have seen and liked it, also read comments that have been left.
 > On `users` page:
 * user can see all registered users.
 * search by name
