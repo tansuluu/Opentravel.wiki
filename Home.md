@@ -25,8 +25,19 @@ By clicking the page he will get more information.
 
 > On `offers` page:
  for more convenience, there is search offers by title, and read detailed information about that place, view how many people have seen and liked it, also read comments that have been left,
-* View all registered users on `users` page, also there is a search by name, and by clicking to name, user will be sent to profile page, where he can find all detailed information about user, all blogs and places that he have written, also read post that have been written to profile page,
-* View all blogs on `blogs` page, for more convenience, there is search blogs by title, and read detailed information about that blog, view how many people have seen and liked it, also read comments that have been left,
+> On `users` page:
+* user can see all registered users.
+* search by name
+* and by clicking to name, user will be sent to profile page
+* there user can see all detailed information about user
+* all added places and blogs written by user
+* also read post that have been written to profile page
+
+> On `blogs` page:
+* view all blogs for more convinience
+* search blogs by title
+* and read detailed information
+* also read comments that have been left
 
 
 ***
