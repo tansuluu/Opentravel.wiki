@@ -23,3 +23,39 @@
 
 ***
 
+***
+- _07.03.19_
+- _16:23_
+- _Learned testing types and testing and methods. _
+- _No issues observed._
+- _Waiting for full server work._
+
+***
+
+
+***
+- _08.03.19_
+- _12:39_
+- _Tested LUP10, LUP11, and filled testrails. _
+- _No issues observed._
+- _Waiting for full server work._
+
+***
+
+***
+- _08.03.19_
+- _12:39_
+- _Tested LUP10, LUP11, and filled testrails. _
+- _No issues observed._
+- _Waiting for full server work._
+
+***
+
+***
+- _12.03.19_
+- _19:42_
+- _Tested LUP13, LUP14, LUP15, LUP16,  LUP17,  LUP18 and filled testrails. _
+- _No issues observed._
+- _Waiting for full server work._
+
+***
