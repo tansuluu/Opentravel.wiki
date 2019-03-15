@@ -1,19 +1,21 @@
-- **Date** -> dd/mm/yy
-- **Document fill time** -> hh/mm
-- **What did/done**?
-- **Any issues**?
-- **Remarks/comments**?
+# Project description
 
-***
-*** Example ***
-- _05.03.19_
-- _18:46_
-- _Worked with some front-end part and successfully merged code with main tree._
-- _No issues observed._
-- _Waiting for tester commnts on my work done._
-*** End of example ***
-***
+_Site for providing services and the best experience in tourism for both parties._
+_Where a party to the provision of services can be any qualified guide by ensuring himself_
+_a stable income. Also for the promotion of tourism in Kyrgyzstan, this project will be very helpful._
+_Investigating and telling foreigners about the expanses of our country, people will share their_
+_knowledge and advise them to visit Kyrgyzstan and their circle of people._
 
-***
-_write here_
-***
+### Developers team description
+
+Members roles and portfolio <br/>
+Mederbek Abdyldaev - back-end - [mederbek.abdyldaev@iaau.edu.kg](mederbek.abdyldaev@iaau.edu.kg) <br/>
+Nadyrbek Sultanov - back-end - [nadyrbek.sultanov@iaau.edu.kg](nadyrbek.sultanov@iaau.edu.kg) <br/>
+Edil Kamchybekov - front-end - [edil.kamchybekov@iaau.edu.kg](edil.kamchybekov@iaau.edu.kg) <br/>
+Elmira Kurmanbekova - front-end - [elmira.kurmanbekova@iaau.edu.kg](elmira.kurmanbekova@iaau.edu.kg) <br/>
+Zarlyk Zhusubaliev - tester - [zarlyk.zhusubaliev@iaau.edu.kg](zarlyk.zhusubaliev@iaau.edu.kg) <br/>
+Tansuluu Myrzaeva - project manager - [tansuluu.myrzaeva@iaau.edu.kg](tansuluu.myrzaeva@iaau.edu.kg) <br/>
+Nurdin Imanaliev - requirement engineer - nurdin.imanaliev@iaau.edu.kg
+
+### [How to RUN](https://github.com/tansuluu/Opentravel/wiki/How-to-run)
+## [HELP](https://github.com/tansuluu/Opentravel/wiki)
