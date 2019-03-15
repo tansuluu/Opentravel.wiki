@@ -59,3 +59,12 @@
 - _Waiting for full server work._
 
 ***
+
+***
+- _15.03.19_
+- _23:42_
+- _Started new sprint. Checked 2 user stories. Started integrating selenium for github._
+- _No issues observed._
+- _Write tests in selenium for earlier stories._
+
+***
