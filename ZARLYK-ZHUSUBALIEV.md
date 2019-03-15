@@ -42,14 +42,6 @@
 
 ***
 
-***
-- _08.03.19_
-- _12:39_
-- _Tested LUP10, LUP11, and filled testrails. _
-- _No issues observed._
-- _Waiting for full server work._
-
-***
 
 ***
 - _12.03.19_
