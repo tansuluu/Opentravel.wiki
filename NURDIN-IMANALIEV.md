@@ -17,5 +17,5 @@
 - 00:02
 - Combine files similar in content, getting rid of duplicates, Redesigned the "[MANUAL FOR TREVELLER SITE](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE)" page and added necessary information, the "[TREVELLER SITE DEVELOPING CHRONOLOGY](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY)" page summarized with the last sprint, minor changes in the files of each developer, correction and structuring of documentation.
 - No issues observed.
-- Waiting for the next two days to summarize the statistics and documentation of the work done.
+- Waiting for the next two days to summarize the statistics and documentation of the work done by the team.
 ***
