@@ -47,8 +47,8 @@ In order to start interacting with the site, make sure that:
 - as well more information about site.
 
 > On `offers` page:
+- view all offers.
 - most searcher offers by their title.
-- all offers.
 - detailed information about all individual places.
 - activity display ( likes, comments ).
 
@@ -65,11 +65,49 @@ In order to start interacting with the site, make sure that:
 - search blogs by title.
 - read detailed information about each individual blog.
 - read comments that have been left on each individual blog.
+- activity display ( likes, comments ).
 ***
 
-### Tourist may: 
-- View `main `page, with short information about features,
-- Read `about` page, where he can find information related to developers,
-- View all offers on `offers` page, for more convenience, there is search offers by title, and read detailed information about that place, view how many people have seen and liked it, also read comments that have been left, and write his own comment, as well delete own comment,
-- View all registered users on `users` page, also there is a search by name, and by clicking to name, user will be sent to profile page, where he can find all detailed information about user, all blogs and places that he have written, also read post that have been written to profile page,
+### Tourist may:
+> On `main `page
+- read about Kyrgyzstan.
+- find out top 6 popular offers.
+- find recently registered tourists.
+- find 3 recently registered guides.
+- find top 3 popular blog.
+- View page, with short information about features.
+
+>  On `about` page: 
+- he can find information related to developers.
+- as well more information about site.
+
+> On `offers` page:
+- view all offers
+- most searcher offers by their title.
+- detailed information about all individual places.
+- activity display ( likes, comments ).
+- writing comments.
+- deleting own comments.
+- putting "like".
+- unput own like".
+
+> On `users` page:
+- can see all registered users.
+- search by name.
+- and by clicking to name, user will be sent to profile page.
+- there user can see all detailed information about searched user.
+- all added places and blogs written by searched user.
+- also read post that have been written to searched profile page.
+
+> On `blogs` page:
+- compose own blog.
+- view all blogs for more actual news.
+- search blogs by title.
+- read detailed information about each individual blog.
+- read comments that have been left on each individual blog.
+- activity display ( likes, comments ).
+- writing comments.
+- deleting own comments.
+- putting "like".
+- unput own like".
 ***
