@@ -1,3 +1,5 @@
+WELCOME TO THE OPEN TRAVEL PROJECT WIKI!
+
 **Timeline and sequential documentation is listed here**
 
 - Work has been distributed and in the first spring
