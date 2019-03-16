@@ -27,7 +27,7 @@ In order to start interacting with the site, make sure that:
 ***
 
 ***
-### Help for
+### Help for:
 1. > [Guest](https://github.com/tansuluu/Opentravel/wiki/MANUAL#guest-may)
 2. > [Tourist](https://github.com/tansuluu/Opentravel/wiki/MANUAL#tourist-may) 
 3. > [Guide](https://github.com/tansuluu/Opentravel/wiki/MANUAL#guide-may) 
@@ -66,8 +66,12 @@ In order to start interacting with the site, make sure that:
 - read detailed information about each individual blog.
 - read comments that have been left on each individual blog.
 - activity display ( likes, comments ).
+
+> GO TO THE HELP SECTION
+
 ***
 
+***
 ### Tourist may:
 > On `main `page
 - read about Kyrgyzstan.
@@ -110,4 +114,55 @@ In order to start interacting with the site, make sure that:
 - deleting own comments.
 - putting "like".
 - unput own like".
+
+> GO TO THE HELP SECTION
+
+***
+
+***
+### Guide may:
+> On `main `page
+- read about Kyrgyzstan.
+- find out top 6 popular offers.
+- find recently registered tourists.
+- find 3 recently registered guides.
+- find top 3 popular blog.
+- View page, with short information about features.
+
+>  On `about` page: 
+- he can find information related to developers.
+- as well more information about site.
+
+> On `offers` page:
+- view all offers
+- most searcher offers by their title.
+- detailed information about all individual places.
+- activity display ( likes, comments ).
+- writing comments.
+- deleting own comments.
+- putting "like".
+- unput own like".
+
+> On `users` page:
+- can see all registered users.
+- search by name.
+- and by clicking to name, user will be sent to profile page.
+- there user can see all detailed information about searched user.
+- all added places and blogs written by searched user.
+- also read post that have been written to searched profile page.
+
+> On `blogs` page:
+- compose own blog.
+- view all blogs for more actual news.
+- search blogs by title.
+- read detailed information about each individual blog.
+- read comments that have been left on each individual blog.
+- activity display ( likes, comments ).
+- writing comments.
+- deleting own comments.
+- putting "like".
+- unput own like".
+
+> GO TO THE HELP SECTION
+
 ***
