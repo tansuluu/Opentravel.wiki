@@ -29,8 +29,8 @@ In order to start interacting with the site, make sure that:
 ***
 - Help for
 1. > [Guest](https://github.com/tansuluu/Opentravel/wiki/MANUAL#guest-may)
-2. > Tourist 
-3. > Guide 
+2. > [Tourist](https://github.com/tansuluu/Opentravel/wiki/MANUAL#tourist-may) 
+3. > [Guide](https://github.com/tansuluu/Opentravel/wiki/MANUAL#guide-may) 
 ***
 
 ***
