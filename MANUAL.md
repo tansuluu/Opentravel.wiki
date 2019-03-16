@@ -67,8 +67,7 @@ In order to start interacting with the site, make sure that:
 - read comments that have been left on each individual blog.
 - activity display ( likes, comments ).
 
-> GO TO THE HELP SECTION
-
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL#help-for)
 ***
 
 ***
@@ -115,8 +114,7 @@ In order to start interacting with the site, make sure that:
 - putting "like".
 - unput own like".
 
-> GO TO THE HELP SECTION
-
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL#help-for)
 ***
 
 ***
@@ -163,6 +161,5 @@ In order to start interacting with the site, make sure that:
 - putting "like".
 - unput own like".
 
-> GO TO THE HELP SECTION
-
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL#help-for)
 ***
