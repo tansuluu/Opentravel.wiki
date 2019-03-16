@@ -28,9 +28,9 @@ In order to start interacting with the site, make sure that:
 
 ***
 ### Help for:
-1. > [Guest](https://github.com/tansuluu/Opentravel/wiki/MANUAL#guest-may)
-2. > [Tourist](https://github.com/tansuluu/Opentravel/wiki/MANUAL#tourist-may) 
-3. > [Guide](https://github.com/tansuluu/Opentravel/wiki/MANUAL#guide-may) 
+1. > [Guest](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#guest-may)
+2. > [Tourist](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#tourist-may) 
+3. > [Guide](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#guide-may) 
 ***
 
 ***
@@ -67,7 +67,7 @@ In order to start interacting with the site, make sure that:
 - read comments that have been left on each individual blog.
 - activity display ( likes, comments ).
 
-> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL#help-for)
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#help-for)
 ***
 
 ***
@@ -114,7 +114,7 @@ In order to start interacting with the site, make sure that:
 - putting "like".
 - unput own like".
 
-> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL#help-for)
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#help-for)
 ***
 
 ***
@@ -161,5 +161,5 @@ In order to start interacting with the site, make sure that:
 - putting "like".
 - unput own like".
 
-> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL#help-for)
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#help-for)
 ***
