@@ -60,3 +60,12 @@
 - _Write tests in selenium for earlier stories._
 
 ***
+
+***
+- _18.03.19_
+- _23:10_
+- _Started writing test in selenium. Writing test for Reg1, Reg2, Reg3. Working on doing clean code for selenium._
+- _No issues observed._
+- _Write tests in selenium for earlier stories._
+
+***
