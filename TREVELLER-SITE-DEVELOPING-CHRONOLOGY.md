@@ -19,23 +19,25 @@
 # WEEK 1
 
 - 05.03
-Worked with templates file and successfully merged code.
-Wrote MainController to the system.
-Started and organized the wiki page for easy collection of action and progress with follow-up documentation.
-Wrote unit test for UserService functions(findById(long id), findByUsername), all tests passed!
-Worked with some front-end part and successfully merged code with main tree.
+> Work with templates file, front-end and successfully merged code with main tree.
+> MainController was written to the system.
+> Started and organized the wiki page for easy collection of action and progress with follow-up documentation.
+> Unit test was written for UserService functions(findById(long id), findByUsername).
+> All tests are passed.
 
 - 06.03
-Worked with templates file and successfully merged code.
-Wrote test case for the UserService, all tests are passed.
-Created application properties file, reconfigured database, made the scheme of db
-_Done selenium for project in local PC. Acceptance tests for LUP6, LUP8, LUP9 finished hand writed tests(not automated, without selenium). _
+> Work with templates file, front-end and successfully merged code with main tree.
+> Created application properties file, reconfigured database, made the scheme of database.
+> Done selenium for project in local PC.
+> Test case was written for the UserService.
+> Acceptance tests for LUP6, LUP8, LUP9.
+> Finished hand writed tests(not automated, without selenium).
+> All tests are passed. 
 
 - 07.03
-Worked with templates file and successfully merged code.
-PlaceController is added, everything work well.
-Merged all pull requests
-_Learned testing types and testing and methods. _
+> Work with templates file, front-end and successfully merged code with main tree.
+> PlaceController was added.
+> Merged all pull requests.
 
 - 08.03
 Worked with templates file and successfully merged code.
