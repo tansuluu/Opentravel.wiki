@@ -19,3 +19,11 @@
 - No issues observed.
 - Waiting for the next two days to summarize the statistics and documentation of the work done by the team.
 ***
+
+***
+- 18.03.19
+- 15:18
+- Redesigned the "[TREVELLER SITE DEVELOPING CHRONOLOGY](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY)" page and added necessary information.
+- no issue observed
+- Waiting for developers worked data comments in their individual pages.
+***
