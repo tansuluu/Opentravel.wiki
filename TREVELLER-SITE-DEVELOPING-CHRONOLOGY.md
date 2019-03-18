@@ -24,7 +24,7 @@
 
 
 ***
-# WEEK 1
+## WEEK 1
 
 > 05.03
 - Work with templates file, front-end and successfully merged code with main tree.
@@ -58,7 +58,7 @@
 ***
 
 ***
-# WEEK 2
+## WEEK 2
 
 > 12.03
 - Tested LUP13, LUP14, LUP15, LUP16, LUP17, LUP18 and filled testrails.
@@ -77,6 +77,6 @@
 ***
 
 ***
-# WEEK 3
+## WEEK 3
 
 ***
