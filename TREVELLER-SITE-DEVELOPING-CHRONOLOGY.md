@@ -66,7 +66,7 @@
 > 12.03
 - Tested LUP13, LUP14, LUP15, LUP16, LUP17, LUP18 and filled testrails.
 
-> End of  first spring
+> END OF FIRST SPRING
 
 > 15.03
 - Started integrating selenium for github.
