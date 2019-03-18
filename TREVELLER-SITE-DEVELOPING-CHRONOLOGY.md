@@ -14,6 +14,14 @@
 
 - Subsequent edits by individual participants will be posted in the appropriate documents with their name.
 
+***
+CHRONOLOGY SECTION
+
+> **WEEK 1**
+> **WEEK 2**
+> **WEEK 3**
+***
+
 
 ***
 # WEEK 1
