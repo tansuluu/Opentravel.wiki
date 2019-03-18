@@ -15,7 +15,7 @@
 - Subsequent edits by individual participants will be posted in the appropriate documents with their name.
 
 ***
-CHRONOLOGY SECTION
+## CHRONOLOGY SECTION
 
 - [WEEK 1](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-1)
 - [WEEK 2](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-2)
