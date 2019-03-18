@@ -17,9 +17,9 @@
 ***
 CHRONOLOGY SECTION
 
-> **WEEK 1**
-> **WEEK 2**
-> **WEEK 3**
+- [WEEK 1](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-1)
+- [WEEK 2](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-2)
+- [WEEK 3](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-3)
 ***
 
 
