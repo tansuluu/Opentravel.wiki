@@ -1,4 +1,4 @@
-WELCOME TO THE OPEN TRAVEL PROJECT WIKI!
+# WELCOME TO THE OPEN TRAVEL PROJECT WIKI!
 
 **Timeline and sequential documentation is listed here**
 
@@ -48,14 +48,14 @@ Blog model is added, everything work well.
 ***
 
 ***
-WEEK 2
+# WEEK 2
 
 - 12.03
 _Tested LUP13, LUP14, LUP15, LUP16, LUP17, LUP18 and filled testrails. _
 
 - End of  first spring
 
--15.03
+- 15.03
 Started new sprint. Checked 2 user stories. Started integrating selenium for github.
 
 - 17.03
@@ -64,6 +64,6 @@ Combine files similar in content, getting rid of duplicates, Redesigned the "[MA
 ***
 
 ***
-WEEK 3
+# WEEK 3
 
 ***
