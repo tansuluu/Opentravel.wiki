@@ -18,50 +18,53 @@
 ***
 # WEEK 1
 
-- 05.03
-> Work with templates file, front-end and successfully merged code with main tree.
-> MainController was written to the system.
-> Started and organized the wiki page for easy collection of action and progress with follow-up documentation.
-> Unit test was written for UserService functions(findById(long id), findByUsername).
-> All tests are passed.
+> 05.03
+- Work with templates file, front-end and successfully merged code with main tree.
+- MainController was written to the system.
+- Started and organized the wiki page for easy collection of action and progress with follow-up documentation.
+- Unit test was written for UserService functions(findById(long id), findByUsername).
+- All tests are passed.
 
-- 06.03
-> Work with templates file, front-end and successfully merged code with main tree.
-> Created application properties file, reconfigured database, made the scheme of database.
-> Done selenium for project in local PC.
-> Test case was written for the UserService.
-> Acceptance tests for LUP6, LUP8, LUP9.
-> Finished hand writed tests(not automated, without selenium).
-> All tests are passed. 
+> 06.03
+- Work with templates file, front-end and successfully merged code with main tree.
+- Created application properties file, reconfigured database, made the scheme of database.
+- Done selenium for project in local PC.
+- Test case was written for the UserService.
+- Acceptance tests for LUP6, LUP8, LUP9.
+- Finished hand writed tests(not automated, without selenium).
+- All tests are passed. 
 
-- 07.03
-> Work with templates file, front-end and successfully merged code with main tree.
-> PlaceController was added.
-> Merged all pull requests.
+> 07.03
+- Work with templates file, front-end and successfully merged code with main tree.
+- PlaceController was added.
+- Merged all pull requests.
 
-- 08.03
-Worked with templates file and successfully merged code.
-Merged all pull requests, ran a project, filled database
-_Tested LUP10, LUP11, and filled testrails. _
+> 08.03
+- Work with templates file, front-end and successfully merged code with main tree.
+- Merged all pull requests, ran a project, filled database.
+- Tested LUP10, LUP11, and filled testrails.
 
-- 09.03
-Blog model is added, everything work well.
+> 09.03
+- Blog model was added.
 
 ***
 
 ***
 # WEEK 2
 
-- 12.03
-_Tested LUP13, LUP14, LUP15, LUP16, LUP17, LUP18 and filled testrails. _
+> 12.03
+- Tested LUP13, LUP14, LUP15, LUP16, LUP17, LUP18 and filled testrails.
 
-- End of  first spring
+> End of  first spring
 
-- 15.03
-Started new sprint. Checked 2 user stories. Started integrating selenium for github.
+> 15.03
+- Started integrating selenium for github.
 
-- 17.03
-Combine files similar in content, getting rid of duplicates, Redesigned the "[MANUAL FOR TREVELLER SITE](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE)" page and added necessary information, the "[TREVELLER SITE DEVELOPING CHRONOLOGY](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY)" page summarized with the last sprint, minor changes in the files of each developer, correction and structuring of documentation.
+> 17.03
+- Combined files similar in content, getting rid of duplicates.
+- Redesigned the "[MANUAL FOR TREVELLER SITE](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE)" page and added necessary information, the "[TREVELLER SITE DEVELOPING CHRONOLOGY](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY)" page summarized with the last sprint/
+- Minor changes in the files of each developer.
+- Overall work with correction and structuring of documentation.
 
 ***
 
