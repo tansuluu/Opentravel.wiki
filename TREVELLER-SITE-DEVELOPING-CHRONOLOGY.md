@@ -55,6 +55,7 @@
 > 09.03
 - Blog model was added.
 
+[GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#chronology-section)
 ***
 
 ***
@@ -74,9 +75,11 @@
 - Minor changes in the files of each developer.
 - Overall work with correction and structuring of documentation.
 
+[GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#chronology-section)
 ***
 
 ***
 ## WEEK 3
 
+[GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#chronology-section)
 ***
