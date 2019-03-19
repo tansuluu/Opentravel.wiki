@@ -1,3 +1,22 @@
+# HOW TO RUN
+* Clone project to your computer [https://github.com/tansuluu/Opentravel.git](https://github.com/tansuluu/Opentravel.git)
+* Change database properties in [application.properties ](https://github.com/tansuluu/Opentravel/blob/master/src/main/resources/application.properties) file with your data 
+    1. username 
+    2. password 
+    3. database name 
+    4. `spring.jpa.hibernate.ddl-auto =update` make it _create_
+* Run project
+    * On terminal
+    * With any IDE environment (`Intellij IDEA, advised`)
+* Insert data to tables [sql tables data](https://github.com/tansuluu/Opentravel/tree/master/src/main/resources/sql)
+    * `spring.jpa.hibernate.ddl-auto =update` make it _update_
+* Now you can open a browser, type [http://localhost:8080/](http://localhost:8080/), where you can see the project!
+
+
+
+
+***
+
 - **Date** -> dd/mm/yy
 - **Document fill time** -> hh/mm
 - **What did/done**?
@@ -40,3 +59,4 @@
 ***
 _write here_
 ***
+
