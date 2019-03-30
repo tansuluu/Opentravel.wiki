@@ -1,1 +1,165 @@
-Welcome to the Opentravel wiki!
+***
+_### WELCOME TO THE OPEN TRAVEL PROJECT WIKI_
+***
+
+***
+_The site is intended for familiarization with the scope of services in tourism. The site is not a complete replacement for high-grade job. The service does not promote any ideological or political goals and is created only for the provision of services in the field of tourism with subsequent necessary decisions._
+***
+
+***
+- System requirements
+
+It is web-based applications without any serious system requirements for use. A stable internet is required, a processor that supports HTML5  code and virtualization of CSS  code and Javascripts latest version.
+***
+
+***
+- First acquaintance with the service
+
+In order to start interacting with the site, make sure that:
+1. You use a web browser that supports the necessary aspects for working with a service that supports HTML5 code and virtualization of CSS  code and JavaScript latest version.
+2. Stable internet connection.
+***
+
+***
+- Beginning of work
+1. Open the browser on your device and make sure of existing a stable Internet connection.
+2. Type in the search box "www._______.__" ****<- domain under constraction****
+***
+
+***
+### Help for:
+1. > [Guest](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#guest-may)
+2. > [Tourist](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#tourist-may) 
+3. > [Guide](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#guide-may) 
+***
+
+***
+### Guest may:
+>  On `main` page:
+- read about Kyrgyzstan.
+- find out top 6 popular offers.
+- find 3 recently registered tourists.
+- find 3 recently registered guides.
+- find top 3 popular blog.
+
+>  On `about` page: 
+- he can find information related to developers.
+- as well more information about site.
+
+> On `offers` page:
+- view all offers.
+- most searcher offers by their title.
+- detailed information about all individual places.
+- activity display ( likes, comments ).
+
+> On `users` page:
+- can see all registered users.
+- search by name.
+- and by clicking to name, user will be sent to profile page.
+- there user can see all detailed information about searched user.
+- all added places and blogs written by searched user.
+- also read post that have been written to searched profile page.
+
+> On `blogs` page:
+- view all blogs for more actual news.
+- search blogs by title.
+- read detailed information about each individual blog.
+- read comments that have been left on each individual blog.
+- activity display ( likes, comments ).
+
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#help-for)
+***
+
+***
+### Tourist may:
+> On `main `page
+- read about Kyrgyzstan.
+- find out top 6 popular offers.
+- find recently registered tourists.
+- find 3 recently registered guides.
+- find top 3 popular blog.
+- View page, with short information about features.
+
+>  On `about` page: 
+- he can find information related to developers.
+- as well more information about site.
+
+> On `offers` page:
+- view all offers
+- most searcher offers by their title.
+- detailed information about all individual places.
+- activity display ( likes, comments ).
+- writing comments.
+- deleting own comments.
+- putting "like".
+- unput own like".
+
+> On `users` page:
+- can see all registered users.
+- search by name.
+- and by clicking to name, user will be sent to profile page.
+- there user can see all detailed information about searched user.
+- all added places and blogs written by searched user.
+- also read post that have been written to searched profile page.
+
+> On `blogs` page:
+- compose own blog.
+- view all blogs for more actual news.
+- search blogs by title.
+- read detailed information about each individual blog.
+- read comments that have been left on each individual blog.
+- activity display ( likes, comments ).
+- writing comments.
+- deleting own comments.
+- putting "like".
+- unput own like".
+
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#help-for)
+***
+
+***
+### Guide may:
+> On `main `page
+- read about Kyrgyzstan.
+- find out top 6 popular offers.
+- find recently registered tourists.
+- find 3 recently registered guides.
+- find top 3 popular blog.
+- View page, with short information about features.
+
+>  On `about` page: 
+- he can find information related to developers.
+- as well more information about site.
+
+> On `offers` page:
+- view all offers
+- most searcher offers by their title.
+- detailed information about all individual places.
+- activity display ( likes, comments ).
+- writing comments.
+- deleting own comments.
+- putting "like".
+- unput own like".
+
+> On `users` page:
+- can see all registered users.
+- search by name.
+- and by clicking to name, user will be sent to profile page.
+- there user can see all detailed information about searched user.
+- all added places and blogs written by searched user.
+- also read post that have been written to searched profile page.
+
+> On `blogs` page:
+- compose own blog.
+- view all blogs for more actual news.
+- search blogs by title.
+- read detailed information about each individual blog.
+- read comments that have been left on each individual blog.
+- activity display ( likes, comments ).
+- writing comments.
+- deleting own comments.
+- putting "like".
+- unput own like".
+
+> [GO TO THE HELP SECTION](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#help-for)
+***
