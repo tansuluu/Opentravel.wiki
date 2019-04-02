@@ -6,10 +6,10 @@ _### WELCOME TO THE OPEN TRAVEL PROJECT WIKI_
 _The site is intended for familiarization with the scope of services in tourism. The site is not a complete replacement for high-grade job. The service does not promote any ideological or political goals and is created only for the provision of services in the field of tourism with subsequent necessary decisions._
 ***
 
-**
+***
 ### System requirements
 
-It is web-based applications without any serious system requirements for use. A stable internet is required, a processor that supports HTML5  code and virtualization of CSS  code and Javascripts latest version.
+It is web-based applications without any serious system requirements for use. A stable internet is required, a processor that supports HTML5 code and virtualization of CSS  code and JavaScript latest version.
 ***
 
 ***
@@ -22,13 +22,16 @@ In order to start interacting with the site, make sure that:
 
 ***
 ### HOW TO RUN
+
+(Being at the development stage, the site is launched using this method below)
+
 * Open the browser on your device and make sure of existing a stable Internet connection.
 * Clone project to your computer [https://github.com/tansuluu/Opentravel.git](https://github.com/tansuluu/Opentravel.git)
 * Change database properties in [application.properties ](https://github.com/tansuluu/Opentravel/blob/master/src/main/resources/application.properties) file with your data 
     1. username 
     2. password 
     3. database name 
-    4. `spring.jpa.hibernate.ddl-auto =update` make it _create_
+    4. `spring.jpa.hibernate.ddl-auto =update` make it `create`
 * Run project
     * On terminal
     * With any IDE environment (`Intellij IDEA, advised`)
