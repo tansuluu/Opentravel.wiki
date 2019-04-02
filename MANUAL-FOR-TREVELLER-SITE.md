@@ -41,6 +41,11 @@ In order to start interacting with the site, make sure that:
 ***
 
 ***
+### Database scheme
+![Data base scheme](https://github.com/tansuluu/Opentravel/blob/master/src/main/resources/database/60761ad7-7e67-44c9-8ebf-23555acd4efb.jpg)
+***
+
+***
 ### Help for:
 1. > [Guest](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#guest-may)
 2. > [Tourist](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE#tourist-may) 
