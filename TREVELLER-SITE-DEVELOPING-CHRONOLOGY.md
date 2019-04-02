@@ -20,6 +20,10 @@
 - [WEEK 1](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-1)
 - [WEEK 2](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-2)
 - [WEEK 3](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-3)
+- [WEEK 1](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-4)
+- [WEEK 2](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-5)
+- [WEEK 3](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#week-6)
+
 ***
 
 
@@ -86,6 +90,30 @@
 ## WEEK 3
 
 > END OF WEEK 3
+
+[GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#chronology-section)
+***
+
+***
+## WEEK 4
+
+> END OF WEEK 4
+
+[GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#chronology-section)
+***
+
+***
+## WEEK 5
+
+> END OF WEEK 5
+
+[GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#chronology-section)
+***
+
+***
+## WEEK 6
+
+> END OF WEEK 6
 
 [GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#chronology-section)
 ***
