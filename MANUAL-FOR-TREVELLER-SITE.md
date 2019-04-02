@@ -22,7 +22,7 @@ Safari 6+ (MacOS only)
 - Browser Configuration:
 
 Strongly Recommended--add www.opentravel.com to trusted sites.
-JavaScript must be enabled
+JavaScript must be enabled.
 Cookies must be enabled.
 Pop-up windows must be enabled.
 ***
