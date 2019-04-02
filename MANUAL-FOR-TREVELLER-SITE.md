@@ -9,7 +9,22 @@ _The site is intended for familiarization with the scope of services in tourism.
 ***
 ### System requirements
 
-It is web-based applications without any serious system requirements for use. A stable internet is required, a processor that supports HTML5 code and virtualization of CSS  code and JavaScript latest version. Any standard web browser. 
+It is web-based applications without any serious system requirements for use.
+
+- Any default Browser:
+
+Chrome* 36+
+Edge* 20+
+Mozilla Firefox 31+
+Internet Explorer 11+ (Windows only)
+Safari 6+ (MacOS only)
+
+- Browser Configuration:
+
+Strongly Recommended--add www.opentravel.com to trusted sites.
+JavaScript must be enabled
+Cookies must be enabled.
+Pop-up windows must be enabled.
 ***
 
 ***
