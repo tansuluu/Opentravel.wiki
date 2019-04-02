@@ -13,18 +13,18 @@ It is web-based applications without any serious system requirements for use.
 
 - Any default Browser:
 
-Google Chrome 36+
-Microsoft Edge 20+
-Mozilla Firefox 31+
-Internet Explorer 11+
-Safari 6+ ( MacOS only )
+- Google Chrome 36+
+- Microsoft Edge 20+
+- Mozilla Firefox 31+
+- Internet Explorer 11+
+- Safari 6+ ( MacOS only )
 
 - Browser Configuration:
 
-Strongly Recommended--add www.opentravel.com to trusted sites.
-JavaScript must be enabled.
-Cookies must be enabled.
-Pop-up windows must be enabled.
+- Strongly Recommended--add www.opentravel.com to trusted sites.
+- JavaScript must be enabled.
+- Cookies must be enabled.
+- Pop-up windows must be enabled.
 ***
 
 ***
