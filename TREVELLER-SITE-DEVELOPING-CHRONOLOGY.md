@@ -116,7 +116,7 @@
 
 > END OF WEEK 6
 
--V 2.0 version of document was uploaded.
+- V 2.0 version of document was uploaded.
 
 > END OF SECOND SPRING
 
