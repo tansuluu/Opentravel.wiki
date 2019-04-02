@@ -69,6 +69,7 @@
 
 > 12.03
 - Tested LUP13, LUP14, LUP15, LUP16, LUP17, LUP18 and filled testrails.
+- V 1.0 version of document was uploaded.
 
 > END OF FIRST SPRING
 
@@ -114,6 +115,8 @@
 ## WEEK 6
 
 > END OF WEEK 6
+
+-V 2.0 version of document was uploaded.
 
 > END OF SECOND SPRING
 
