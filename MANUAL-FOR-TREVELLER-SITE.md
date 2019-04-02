@@ -13,11 +13,11 @@ It is web-based applications without any serious system requirements for use.
 
 - Any default Browser:
 
-Chrome* 36+
-Edge* 20+
+Google Chrome 36+
+Microsoft Edge 20+
 Mozilla Firefox 31+
-Internet Explorer 11+ (Windows only)
-Safari 6+ (MacOS only)
+Internet Explorer 11+
+Safari 6+ ( MacOS only )
 
 - Browser Configuration:
 
