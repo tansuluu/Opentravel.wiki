@@ -78,7 +78,7 @@
 
 > 17.03
 - Combined files similar in content, getting rid of duplicates.
-- Redesigned the "[MANUAL FOR TREVELLER SITE](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE)" page and added necessary information, the "[TREVELLER SITE DEVELOPING CHRONOLOGY](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY)" page summarized with the last sprint/
+- Redesigned the "[MANUAL FOR TREVELLER SITE](https://github.com/tansuluu/Opentravel/wiki/MANUAL-FOR-TREVELLER-SITE)" page and added necessary information, the "[TREVELLER SITE DEVELOPING CHRONOLOGY DOCUMENT](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT)" page summarized with the last sprint/
 - Minor changes in the files of each developer.
 - Overall work with correction and structuring of documentation.
 
