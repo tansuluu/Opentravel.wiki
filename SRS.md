@@ -1,10 +1,6 @@
 ## Software Requirements Specification
 
 ***
-### Responsible for documentations - [requirement engineer](https://github.com/tansuluu/Opentravel#developers-team-description)
-***
-
-***
 _A software requirements specification (SRS) is a description of a software system to be developed. It is modeled after business requirements specification (CONOPS), also known as a stakeholder requirements specification (StRS).The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction._ 
 ***
 
