@@ -115,5 +115,7 @@
 
 > END OF WEEK 6
 
+> END OF SECOND SPRING
+
 [GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY#chronology-section)
 ***
