@@ -5,11 +5,11 @@ _A software requirements specification (SRS) is a description of a software syst
 ***
 
 ***
-[Link to actual version](https://docs.google.com/document/d/1dh7yDYtWL046pw_XRHTQRu4Cs1fsdunj-Vno02xrhHA/edit?usp=sharing)
+[Link to actual version](https://docs.google.com/document/d/1dh7yDYtWL046pw_XRHTQRu4Cs1fsdunj-Vno02xrhHA/edit?usp=sharing) 
 ***
 
 ***
-## Early versions
+## All versions locally
 
 * [BETA VERSION](https://github.com/tansuluu/Opentravel/blob/master/Documentations/BETA/SRS%20-%20BETA.pdf) 
 * [V1.0](https://github.com/tansuluu/Opentravel/blob/master/Documentations/V1.0/SRS%20-%20V1.0.pdf)
