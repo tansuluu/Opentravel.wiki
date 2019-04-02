@@ -9,7 +9,7 @@ _The site is intended for familiarization with the scope of services in tourism.
 ***
 ### System requirements
 
-It is web-based applications without any serious system requirements for use. A stable internet is required, a processor that supports HTML5 code and virtualization of CSS  code and JavaScript latest version.
+It is web-based applications without any serious system requirements for use. A stable internet is required, a processor that supports HTML5 code and virtualization of CSS  code and JavaScript latest version. Any standard web browser. 
 ***
 
 ***
