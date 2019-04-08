@@ -100,6 +100,10 @@
 ## WEEK 4
 > 25 - 31.03
 - Tested USE4, USE5, USE8.
+- Test cases were designed/runed.
+
+- Merged all pull requests, ran a project, filled database.
+- Unit test was written
 
 > END OF WEEK 4
 
@@ -109,8 +113,12 @@
 ***
 ## WEEK 5
 > 01 - 07.03
+- Merged all pull requests, ran a project, filled database.
+- Unit test was written
+
 - Getting ready for 2nd sprint end report.
 - V 2.0 version of document was uploaded.
+
 - Redesigning of Documentation folder, older versions of documents was uploaded.  
 
 > END OF WEEK 5
