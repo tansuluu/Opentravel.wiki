@@ -22,7 +22,6 @@
 - [WEEK 3](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-3)
 - [WEEK 4](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-4)
 - [WEEK 5](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-5)
-- [WEEK 6](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-6)
 
 ***
 
@@ -89,7 +88,7 @@
 
 ***
 ## WEEK 3
-> 18 - 24.03 
+> 18 - 24.03
 > END OF WEEK 3
 
 [GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#chronology-section)
@@ -105,7 +104,7 @@
 
 ***
 ## WEEK 5
-> 01 - 07.03 
+> 01 - 07.03
 > END OF WEEK 5
 
 - V 2.0 version of document was uploaded.
