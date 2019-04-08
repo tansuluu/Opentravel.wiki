@@ -89,6 +89,7 @@
 ***
 ## WEEK 3
 > 18 - 24.03
+- LUP4, LUP9, LUP10, LUP11.
 
 > END OF WEEK 3
 
@@ -98,6 +99,7 @@
 ***
 ## WEEK 4
 > 25 - 31.03
+- Tested USE4, USE5, USE8.
 
 > END OF WEEK 4
 
@@ -107,8 +109,9 @@
 ***
 ## WEEK 5
 > 01 - 07.03
-
+- Getting ready for 2nd sprint end report.
 - V 2.0 version of document was uploaded.
+- Redesigning of Documentation folder, older versions of documents was uploaded.  
 
 > END OF WEEK 5
 
