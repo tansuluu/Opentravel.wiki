@@ -22,7 +22,7 @@
 - [WEEK 3](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-3)
 - [WEEK 4](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-4)
 - [WEEK 5](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-5)
-
+- [WEEK 6](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-6)
 ***
 
 
@@ -112,12 +112,12 @@
 
 ***
 ## WEEK 5
-> 01 - 07.03
+> 01 - 07.04
 - Merged all pull requests, ran a project, filled database.
 - Unit test was written
 
 - Getting ready for 2nd sprint end report.
-- V 2.0 version of document was uploaded.
+- V 1.2 version of document was uploaded.
 
 - Redesigning of Documentation folder, older versions of documents was uploaded.  
 
@@ -126,3 +126,34 @@
 [GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#chronology-section)
 ***
 
+***
+## WEEK 6
+> 08.04
+- comments section abilities updated.
+
+> 10.04
+- main functions implemented.
+- Now group chats are enabled.
+
+> 11.04
+- Merged all pull requests, ran a project, filled database.
+- Unit test was written.
+
+> 12.04
+- Registration with confirmation.
+- LOGIN , RESET PASSWORD.
+- Profile page abilities updated.
+- Introducton to service added.
+
+> 13.04
+- Getting ready for 3rd sprint end report.
+- Paging to documentation was added.
+- V 1.3 version of document was uploaded.
+
+> 14.04
+- Places and blogs pages with more fuctionality.
+
+> END OF WEEK 6
+
+[GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#chronology-section)
+***
