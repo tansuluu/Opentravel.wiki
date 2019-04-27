@@ -163,7 +163,7 @@
 ## FINAL WEEK'S
 
 
-> END OF FINAL WEEK
+> END OF FINAL WEEK'S
 
 [GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#chronology-section)
 ***
