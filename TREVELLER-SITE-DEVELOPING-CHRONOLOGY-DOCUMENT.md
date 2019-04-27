@@ -23,6 +23,7 @@
 - [WEEK 4](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-4)
 - [WEEK 5](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-5)
 - [WEEK 6](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#week-6)
+- [Final Week](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#final-week)
 ***
 
 
@@ -154,6 +155,15 @@
 - Places and blogs pages with more fuctionality.
 
 > END OF WEEK 6
+
+[GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#chronology-section)
+***
+
+***
+## FINAL WEEK
+
+
+> END OF FINAL WEEK
 
 [GO UP TO CHRONOLOGY SECTION](https://github.com/tansuluu/Opentravel/wiki/TREVELLER-SITE-DEVELOPING-CHRONOLOGY-DOCUMENT#chronology-section)
 ***
