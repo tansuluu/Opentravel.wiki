@@ -161,7 +161,29 @@
 
 ***
 ## FINAL WEEK'S
+> 18.04
+- Merged all pull requests, ran a project, filled database.
+- Unit test was written.
 
+> 19.04
+- Admin page was deployed.
+- Admin privelegies on comments section added.
+
+> 22.04
+- Favourites places page added.
+- Places and blogs pages with more fuctionality.
+
+> 24.04
+- comments section abilities updated.
+- LICENCE added.
+
+> 25.04
+- Now viewing statistics working properly.
+
+> 27.04
+- "END GAME" version of document was uploaded.
+- Sequence diagram added.
+- minor changes in documentations.
 
 > END OF FINAL WEEK'S
 
