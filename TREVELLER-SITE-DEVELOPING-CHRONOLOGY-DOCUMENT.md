@@ -179,6 +179,7 @@
 
 > 25.04
 - Now viewing statistics working properly.
+- New logo was added.
 
 > 27.04
 - "END GAME" version of document was uploaded.
